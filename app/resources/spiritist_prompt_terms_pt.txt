@@ -2,40 +2,86 @@
 #
 # Termos que orientam o Whisper em palestras espíritas em português.
 # As categorias reaproveitam os pesos do Church Cap:
-#   theology = doutrina, biblical_names = nomes, bible_books_places = obras,
+#   theology = doutrina e temas, biblical_names = pessoas,
+#   bible_books_places = obras, organizações e lugares,
 #   christian_phrases = expressões.
+#
+# Prioridades revistas com as transcrições do simpósio da USES / AME Suíça
+# (Berna, novembro de 2026, ~57 mil palavras). Ver docs/glossario-simposio-espirita.md.
+# O prompt do Whisper tem tamanho limitado: termos de prioridade maior entram primeiro.
+# Ordem: termos que o Whisper costuma errar (nomes e palavras doutrinárias raras) vêm antes.
 theology|100|perispírito
-theology|98|desobsessão
-theology|96|reencarnação
-theology|94|mediunidade
-theology|92|obsessão
-theology|90|desencarnação
-theology|88|livre-arbítrio
-theology|86|fluidoterapia
-theology|84|psicografia
-theology|82|psicofonia
-theology|80|passe
+theology|99|desobsessão
+theology|98|reencarnação
+theology|97|mediunidade
+theology|96|desencarnação
+theology|95|espiritualidade
+theology|94|anamnese espiritual
+theology|93|médico-espírita
+theology|92|resiliência
+theology|91|perdão
+theology|90|gratidão
+theology|89|arrependimento
+theology|88|reparação
+theology|87|obsessão
+theology|86|reforma íntima
+theology|85|plano espiritual
+theology|84|fluido cósmico
+theology|83|livre-arbítrio
+theology|82|fluidoterapia
+theology|81|psicografia
+theology|80|psicofonia
+theology|79|passe
 theology|78|Codificação
-theology|76|Doutrina Espírita
-theology|74|plano espiritual
-biblical_names|100|Allan Kardec
-biblical_names|98|Chico Xavier
-biblical_names|96|Emmanuel
-biblical_names|94|André Luiz
-biblical_names|92|Joanna de Ângelis
-biblical_names|90|Bezerra de Menezes
-biblical_names|88|Divaldo Franco
-biblical_names|86|Léon Denis
-biblical_names|84|Jesus
-biblical_names|82|Herculano Pires
+theology|77|Doutrina Espírita
+theology|76|progresso espiritual
+theology|75|leis divinas
+theology|74|homeopatia
+theology|73|psiquiatria
+theology|72|sistema imunológico
+theology|71|sistema límbico
+biblical_names|100|André Luiz
+biblical_names|99|Emmanuel
+biblical_names|98|Joanna de Ângelis
+biblical_names|97|Divaldo Pereira Franco
+biblical_names|96|Chico Xavier
+biblical_names|95|Bezerra de Menezes
+biblical_names|94|Marlene Nobre
+biblical_names|93|Décio Iandoli Jr.
+biblical_names|92|Humberto de Campos
+biblical_names|91|Zaqueu
+biblical_names|90|Candace Pert
+biblical_names|89|Kankyo Tannier
+biblical_names|88|Jon Kabat-Zinn
+biblical_names|87|Bruce Lipton
+biblical_names|86|Viktor Frankl
+biblical_names|85|Lísias
+biblical_names|84|Narcísia
+biblical_names|83|Madre Teresa
+biblical_names|82|Léon Denis
+biblical_names|81|Herculano Pires
 biblical_names|80|Gabriel Delanne
+biblical_names|79|Jesus
+biblical_names|78|Allan Kardec
 bible_books_places|100|O Livro dos Espíritos
-bible_books_places|98|O Evangelho Segundo o Espiritismo
-bible_books_places|96|O Livro dos Médiuns
-bible_books_places|94|O Céu e o Inferno
-bible_books_places|92|A Gênese
-bible_books_places|90|Revista Espírita
-bible_books_places|88|Nosso Lar
-christian_phrases|100|Fora da caridade não há salvação
-christian_phrases|98|evangelho no lar
-christian_phrases|96|prece
+bible_books_places|99|O Evangelho Segundo o Espiritismo
+bible_books_places|98|O Céu e o Inferno
+bible_books_places|97|O Livro dos Médiuns
+bible_books_places|96|A Gênese
+bible_books_places|95|Nosso Lar
+bible_books_places|94|Missionários da Luz
+bible_books_places|93|USES
+bible_books_places|92|AME Suíça
+bible_books_places|91|AME Brasil
+bible_books_places|90|MEDNESP
+bible_books_places|89|Associação Médico-Espírita
+bible_books_places|88|Fraternidade Sem Fronteiras
+bible_books_places|87|Nação Ubuntu
+bible_books_places|86|Código Penal da Vida Futura
+bible_books_places|85|Revista Espírita
+christian_phrases|100|Evangelho no Lar
+christian_phrases|99|prece
+christian_phrases|98|Bendito Aguilhão
+christian_phrases|97|Bem-aventurados os aflitos
+christian_phrases|96|O amor cobre a multidão de pecados
+christian_phrases|95|Fora da caridade não há salvação

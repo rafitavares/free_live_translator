@@ -55,11 +55,9 @@ DEFAULT_INITIAL_PROMPTS = {
         "Church service audio with prayer, Bible readings, worship, sermon, Scripture, "
         "Jesus Christ, Holy Spirit, Psalm, Psalms, Ephesians, Corinthians, Thessalonians."
     ),
-    "pt": (
-        "Palestra espírita em português, com prece, Evangelho Segundo o Espiritismo, "
-        "Allan Kardec, perispírito, desobsessão, reencarnação, mediunidade, passe, "
-        "Chico Xavier, Emmanuel, André Luiz, Joanna de Ângelis, Bezerra de Menezes."
-    ),
+    # Curto de propósito: o limite do prompt permanente é de 68 tokens e o
+    # espaço restante é preenchido pelos termos do glossário (por prioridade).
+    "pt": "Palestra espírita em português sobre a Doutrina de Allan Kardec.",
 }
 
 

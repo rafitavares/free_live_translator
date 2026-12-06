@@ -66,6 +66,13 @@ _PROMPT_CATEGORY_WEIGHTS = {
 }
 
 
+def _prompt_label() -> str:
+    """Fork: rótulo do vocabulário no prompt do Whisper, na língua do palestrante."""
+    from app.source_language import SOURCE_LANGUAGE
+
+    return "Christian vocabulary" if SOURCE_LANGUAGE == "en" else "Vocabulário espírita"
+
+
 def _builtin_resources_for_source() -> tuple[Path, Path]:
     """Fork: escolhe correções e termos embutidos pela língua do palestrante."""
     from app.source_language import SOURCE_LANGUAGE
@@ -204,7 +211,7 @@ class Glossary:
                 while queues[category]:
                     entry = queues[category].pop(0)
                     candidate_terms = included + [entry.text]
-                    suffix = f"Christian vocabulary: {', '.join(candidate_terms)}."
+                    suffix = f"{_prompt_label()}: {', '.join(candidate_terms)}."
                     candidate = " ".join(value for value in (base, suffix) if value)
                     if _default_token_count(candidate) > max_tokens:
                         # A shorter lower-priority entry may still fit.
@@ -219,7 +226,7 @@ class Glossary:
                     break
             if not added:
                 break
-        suffix = f"Christian vocabulary: {', '.join(included)}." if included else ""
+        suffix = f"{_prompt_label()}: {', '.join(included)}." if included else ""
         return " ".join(value for value in (base, suffix) if value) or None
 
     @staticmethod
